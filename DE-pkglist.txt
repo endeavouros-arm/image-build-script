@@ -88,7 +88,7 @@ GNOME xdg-desktop-portal
 GNOME xdg-user-dirs-gtk
 
 XFCE4 endeavouros-xfce4-terminal-colors
-XFCE4 eos-settings-xfce4
+XFC eos-settings-xfce4
 XFCE4 arc-gtk-theme-eos
 XFCE4 eos-lightdm-slick-theme
 XFCE4 eos-qogir-icons
@@ -125,6 +125,8 @@ XFCE4 xfce4-wavelan-plugin
 XFCE4 xfce4-weather-plugin
 XFCE4 xfce4-whiskermenu-plugin
 XFCE4 xfce4-xkb-plugin
+XFC xorg-xdpyinfo
+XFC xorg-xwayland
 
 CINNAMON arc-gtk-theme-eos
 CINNAMON blueman

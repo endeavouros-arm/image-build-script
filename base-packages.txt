@@ -157,6 +157,7 @@ xorg-xinit
 xorg-xinput
 xorg-xkill
 xorg-xrandr
+xorg-xwayland
 xsettingsd
 xterm
 xz

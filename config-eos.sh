@@ -800,6 +800,13 @@ Main() {
     else
        rm /root/config.toml
     fi
+
+    if [ "$DENAME" == "XFCE4" ]; then
+       mkdir -p /home/$USERNAME/.config/gtk-3.0/
+       printf "\n[Settings]\ngtk-theme-name=Arc-Dark\ngtk-icon-theme-name=Qogir-Dark\n\n" >> /home/$USERNAME/.config/gtk-3.0/settings.ini
+       chown -R $USERNAME:$USERNAME /home/$USERNAME/.config/gtk-3.0
+    fi
+
 #    if [ "$DENAME" == "COSMIC" ]; then
 #       cp -R /root/cosmic /home/$USERNAME/.config/
 #    fi
